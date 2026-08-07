@@ -1,0 +1,54 @@
+# POS System - New Features Guide
+
+## 8 Major Improvements Made
+
+### 1. Dark/Light Theme Toggle
+- Click "📋 Theme" in menu bar to switch themes
+- Preference automatically saved
+- Survives app restarts
+
+### 2. Help & Shortcuts (Ctrl+H)
+- Comprehensive keyboard shortcuts guide
+- Tips for power users
+- Available in menu bar or Ctrl+H
+
+### 3. Settings Panel (Ctrl+,)
+Three configuration tabs:
+- **General**: Theme selection
+- **Receipt**: Shop name, address, tax ID, footer
+- **Database**: Backup, restore, maintenance
+
+### 4. Payment Method Tracking
+- Choose payment type at checkout (Cash/Card/Check/Mobile)
+- Recorded with every transaction
+
+### 5. Bulk CSV Import (📥 Bulk Import)
+- Import multiple products from CSV file
+- Format: name, category, cost, price, stock
+- Shows error summary and success count
+
+### 6. Database Backup (Ctrl+B or Settings)
+- Quick backup to Downloads folder
+- Custom backup location option
+- One-click restore capability
+
+### 7. Receipt Customization
+- Configure shop name, address, tax ID, footer
+- Settings saved and applied to all receipts
+
+### 8. Enhanced Menu Bar
+- Top navigation with quick access buttons
+- Theme indicator display
+- All major features 2 clicks away
+
+## Keyboard Shortcuts
+- Ctrl+H → Help
+- Ctrl+, → Settings
+- Ctrl+B → Quick Backup
+- Ctrl+Q → Quit
+
+## No Additional Dependencies
+All improvements use existing libraries - nothing new to install!
+
+## Start Using Now
+The app is ready to use with all new features enabled!
